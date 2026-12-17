@@ -2,7 +2,7 @@
 
 Desenvolvedor **Back-End Java** e estudante de **Engenharia de Software**, focado em construir APIs confiáveis, arquiteturas de microsserviços e automações que resolvem problemas reais no dia a dia de desenvolvimento.
 
-Hoje atuo como freelancer e busco minha próxima oportunidade em um time de engenharia como **Desenvolvedor Back-End Java**.
+Hoje atuo como freelancer e em aprendizado continuo como **Desenvolvedor Back-End Java**.
 
 #### 🛠️ Principais tecnologias
 - **Linguagem & Frameworks:** Java (21), Spring Boot 3, Spring Security, Spring Data (JPA / MongoDB), Spring Cloud OpenFeign
