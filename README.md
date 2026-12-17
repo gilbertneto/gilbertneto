@@ -1,4 +1,4 @@
-### Olá, eu sou o Gilberto Neto 👋
+### Sobre mim 👋
 
 Desenvolvedor **Back-End Java** e estudante de **Engenharia de Software**, focado em construir APIs confiáveis, arquiteturas de microsserviços e automações que resolvem problemas reais no dia a dia de desenvolvimento.
 
