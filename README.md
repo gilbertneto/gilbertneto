@@ -7,6 +7,7 @@ Hoje atuo como freelancer e em aprendizado continuo como **Desenvolvedor Back-En
 #### 🛠️ Principais tecnologias
 - **Linguagem**: Java
 - **Backend**: Spring Boot, REST APIs, OpenFeign
+- **FrontEnd**: JavaScript, HTML, CSS (noções básicas)
 - **Banco de Dados**: PostgreSQL, MongoDB, H2, Flyway
 - **DevOps & Ferramentas**: Git, Docker, Swagger
 - **Qualidade**: Unit 5, Mockito
