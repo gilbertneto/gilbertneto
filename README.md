@@ -5,9 +5,9 @@ Desenvolvedor **Back-End Java** e estudante de **Engenharia de Software**, focad
 Hoje atuo como freelancer e em aprendizado continuo como **Desenvolvedor Back-End Java**.
 
 #### 🛠️ Principais tecnologias
-- **Linguagem & Frameworks:** Java (21), Spring Boot 3, Spring Security, Spring Data (JPA / MongoDB), Spring Cloud OpenFeign
-- **Banco de Dados & Migrations:** PostgreSQL, MongoDB, H2, Flyway
-- **Qualidade, Docs & DevOps:** JUnit 5, Mockito, OpenAPI/Swagger, Docker, Git, GitHub Actions
+- Java, Spring Boot, Spring Security, Spring Data (JPA / MongoDB), Spring Cloud OpenFeign
+- PostgreSQL, MongoDB, H2, Flyway
+- Unit 5, Mockito, OpenAPI/Swagger, Docker, Git, GitHub Actions
 
 #### 🚀 Projetos em destaque
 - **[SpringDocAI](https://github.com/gilbertneto/spring-doc-ai)** — Gerador automático de documentação de APIs com IA. Extrai a AST de projetos Spring Boot com JavaParser e usa LLMs para produzir referência de API, guia de integração e diagrama de arquitetura, com processamento assíncrono, retry/backoff exponencial e 43 testes automatizados.
