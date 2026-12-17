@@ -5,7 +5,7 @@ Desenvolvedor **Back-End Java** e estudante de **Engenharia de Software**, focad
 Hoje atuo como freelancer e em aprendizado continuo como **Desenvolvedor Back-End Java**.
 
 #### 🛠️ Principais tecnologias
-- **Linguagem**: Java,  
+- **Linguagem**: Java
 - **Backend**: Spring Boot, REST APIs, OpenFeign
 - **Banco de Dados**: PostgreSQL, MongoDB, H2, Flyway
 - **DevOps & Ferramentas**: Git, Docker, Swagger
